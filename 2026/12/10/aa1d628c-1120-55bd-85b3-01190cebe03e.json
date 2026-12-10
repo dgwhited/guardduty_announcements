@@ -1,0 +1,10 @@
+{
+  "version": "1",
+  "type": "NEW_FEATURES",
+  "featureDetails": [
+    {
+      "featureLink": "https://docs.aws.amazon.com/guardduty/latest/ug/gdu-malware-protection-s3.html",
+      "featureDescription": "Amazon GuardDuty Malware Protection for S3 now lets you protect up to 1000 Amazon S3 buckets in an AWS account in each AWS Region, up from 25. The higher limit applies to accounts that start using Malware Protection for S3 on or after 12/09/2026. Standard Malware Protection for S3 pricing applies."
+    }
+  ]
+}
